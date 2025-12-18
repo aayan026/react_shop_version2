@@ -1,0 +1,52 @@
+header{
+  padding: 5px 2px;
+  background-color: #CCCCCC;
+}
+
+header nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1{
+  color:  white;
+}
+header nav ul{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+main{
+  width: 1500px;
+}
+main.catalog{
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+main.catalog select{
+  width: 230px;
+  height: 45px;
+  align-self: flex-end;
+  margin-top: 30px;
+  font-size: 16px;
+  margin-left: 24px;
+  border-radius: 20px;
+}
+
+main.catalog input{
+width: 200px;
+padding: 10px;
+height: 25px;
+align-self: center;
+border-radius: 20px;
+}
+
+main.catalog ul{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  margin-top: 30px;
+}
